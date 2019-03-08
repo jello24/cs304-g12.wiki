@@ -17,3 +17,5 @@ Tutorial on how to use AWT and Swing to create a basic Java GUI.
 * [Eclipse WindowBuilder Tutorial](https://examples.javacodegeeks.com/desktop-java/ide/eclipse/eclipse-windowbuilder-tutorial/)
 
 Tutorial on how to use Eclipse's WindowBuilder to layout GUI quickly
+
+* [Video on making multi-view Java apps](https://youtu.be/bKPGEqJHWaE)
