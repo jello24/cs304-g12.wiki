@@ -12,7 +12,7 @@ Official JDBC API documentation and tutorial by Oracle.
 
 * [Java GUI Programming Tutorial](http://www.ntu.edu.sg/home/ehchua/programming/java/j4a_gui.html)
 
-Tutorial on how to use AWT and Swing to create a basic Java GUI.
+Tutorial on how to use AWT and Swing to create a basic Java GUI. Use the below tutorials instead!
 
 * [Eclipse WindowBuilder Tutorial](https://examples.javacodegeeks.com/desktop-java/ide/eclipse/eclipse-windowbuilder-tutorial/)
 
